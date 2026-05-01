@@ -1,0 +1,12 @@
+build/
+dist/
+
+.vscode/
+.cache/
+.vs/
+.git/
+compile_commands.json
+
+*.exe
+*.dll
+*.obj
